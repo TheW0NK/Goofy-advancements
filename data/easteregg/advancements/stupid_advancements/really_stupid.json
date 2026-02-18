@@ -1,0 +1,86 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_helmet"
+    },
+    "title": {
+      "text": "Really Stupid."
+    },
+    "description": {
+      "text": "Something is wrong with you; You crafted netherite in a crafting table."
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "crafted_sword": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "easteregg:stupid_netherite_tools/sword"
+      }
+    },
+    "crafted_pickaxe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "easteregg:stupid_netherite_tools/pickaxe"
+      }
+    },
+    "crafted_axe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "easteregg:stupid_netherite_tools/axe"
+      }
+    },
+    "crafted_shovel": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "easteregg:stupid_netherite_tools/shovel"
+      }
+    },
+    "crafted_hoe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "easteregg:stupid_netherite_tools/hoe"
+      }
+    },
+    "crafted_helmet": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "easteregg:stupid_netherite_armor/helmet"
+      }
+    },
+    "crafted_chestplate": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "easteregg:stupid_netherite_armor/chestplate"
+      }
+    },
+    "crafted_leggings": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "easteregg:stupid_netherite_armor/pants"
+      }
+    },
+    "crafted_boots": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "easteregg:stupid_netherite_armor/shoes"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "crafted_sword",
+      "crafted_pickaxe",
+      "crafted_axe",
+      "crafted_shovel",
+      "crafted_hoe",
+      "crafted_helmet",
+      "crafted_chestplate",
+      "crafted_leggings",
+      "crafted_boots"
+    ]
+  ]
+}
